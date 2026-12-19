@@ -1,0 +1,4 @@
+interface:
+  display_name: "源码导师 · Source Code Tutor"
+  short_description: "从真实功能读懂项目源码，跟踪调用链，用预测、练习和复习巩固理解"
+  default_prompt: "用 $source-code-tutor 带我学习当前项目，从一条真实的业务流程开始，用大白话讲解，每次只问我一个问题。"
